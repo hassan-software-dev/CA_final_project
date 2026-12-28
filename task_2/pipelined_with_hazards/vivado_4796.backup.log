@@ -1,0 +1,70 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Tue Dec  2 23:05:50 2025
+# Process ID: 4796
+# Current directory: D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent24100 D:\uni\sem3\ca\vivado\final_project\task_2\pipelined_with_hazards\pipelined.xpr
+# Log file: D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards/vivado.log
+# Journal file: D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards/pipelined.xpr
+Scanning sources...
+Finished scanning sources
+WARNING: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards/pipelined.srcs/sources_1'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.1/data/ip'.
+open_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 1026.082 ; gain = 0.000
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards/pipelined.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_PIPELINED_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards/pipelined.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_PIPELINED_tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards/pipelined.sim/sim_1/behav/xsim'
+"xelab -wto 5391ecc671b54515a27b28db822d146a --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_PIPELINED_tb_behav xil_defaultlib.RISC_V_PIPELINED_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto 5391ecc671b54515a27b28db822d146a --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_PIPELINED_tb_behav xil_defaultlib.RISC_V_PIPELINED_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 64 differs from formal bit length 1 for port 'reset' [D:/uni/sem3/ca/vivado/final_project/task_2/sources/RISC_V_Processor_Pipelined.v:91]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards/pipelined.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RISC_V_PIPELINED_tb_behav -key {Behavioral:sim_1:Functional:RISC_V_PIPELINED_tb} -tclbatch {RISC_V_PIPELINED_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+source RISC_V_PIPELINED_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RISC_V_PIPELINED_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1026.082 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  2 23:08:11 2025...

@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Wed Dec  3 13:05:49 2025
+# Process ID: 6668
+# Current directory: D:/uni/sem3/ca/vivado/final_project/task_3
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent12612 D:\uni\sem3\ca\vivado\final_project\task_3\task 3.xpr
+# Log file: D:/uni/sem3/ca/vivado/final_project/task_3/vivado.log
+# Journal file: D:/uni/sem3/ca/vivado/final_project/task_3\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {D:/uni/sem3/ca/vivado/final_project/task_3/task 3.xpr}
+update_compile_order -fileset sources_1

@@ -1,0 +1,19 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+D:/uni/sem3/ca/vivado/final_project/task_1/simulation/RISC_V_tb.v,1764145850,verilog,,,,RISC_V_tb,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/single_cycle_bubblesort/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1764145850,verilog,,,,glbl,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/ALU_64_bit.v,1764145850,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/ALU_control.v,,ALU_64_bit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/ALU_control.v,1764156567,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/Adder.v,,ALU_control,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/Adder.v,1764156435,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/Branch_unit.v,,Adder,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/Branch_unit.v,1764156489,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/Data_Memory.v,,Branch_unit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/Data_Memory.v,1764697714,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/Instruction_Memory.v,,Data_Memory,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/Instruction_Memory.v,1764697381,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/Program_counter.v,,Instruction_Memory,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/Program_counter.v,1764156449,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/RISC_V_Processor.v,,Program_Counter,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/RISC_V_Processor.v,1764151054,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/control_unit.v,,RISC_V_Processor,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/control_unit.v,1764145850,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/immediate_data_extractor.v,,control_unit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/immediate_data_extractor.v,1764145850,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/instruction_parser.v,,immediate_data_extractor,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/instruction_parser.v,1764145850,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/mux.v,,instruction_parser,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/mux.v,1764145850,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/sources/registerFile.v,,mux,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_1/sources/registerFile.v,1764145850,verilog,,D:/uni/sem3/ca/vivado/final_project/task_1/simulation/RISC_V_tb.v,,registerFile,,,,,,,,

@@ -1,0 +1,26 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+D:/uni/sem3/ca/vivado/final_project/task_3/sim/forwarding_tb.v,1764778717,verilog,,,,forwarding_tb,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/ALU_64_bit.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/ALU_control.v,,ALU_64_bit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/ALU_control.v,1764753205,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/Adder.v,,ALU_control,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/Adder.v,1764696724,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/Branch_unit.v,,Adder,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/Branch_unit.v,1764753947,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/Data_Memory.v,,Branch_unit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/Data_Memory.v,1764771845,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/EX_MEM.v,,Data_Memory,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/EX_MEM.v,1764696815,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/Hazard_detection_unit.v,,EX_MEM,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/Hazard_detection_unit.v,1764753205,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/ID_EX.v,,Hazard_detection_unit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/ID_EX.v,1764753452,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/IF_ID.v,,ID_EX,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/IF_ID.v,1764753452,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/Instruction_Memory.v,,IF_ID,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/Instruction_Memory.v,1764778160,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/MEM_WB.v,,Instruction_Memory,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/MEM_WB.v,1764696825,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/Program_counter.v,,MEM_WB,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/Program_counter.v,1764696733,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/RISC_V_Processor_Pipelined.v,,Program_Counter,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/RISC_V_Processor_Pipelined.v,1764771326,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/control_unit.v,,RISC_V_Processor_Pipelined,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/control_unit.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/forwarding_unit.v,,control_unit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/forwarding_unit.v,1764753205,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/immediate_data_extractor.v,,forwarding_unit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/immediate_data_extractor.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/instruction_parser.v,,immediate_data_extractor,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/instruction_parser.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/mux.v,,instruction_parser,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/mux.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/mux_3to1.v,,mux,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/mux_3to1.v,1764696783,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sources/registerFile.v,,mux_3to1,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/sources/registerFile.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_3/sim/forwarding_tb.v,,registerFile,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_3/task 3.sim/sim_1/behav/xsim/glbl.v,1764145851,verilog,,,,glbl,,,,,,,,

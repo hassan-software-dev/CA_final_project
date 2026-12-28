@@ -1,0 +1,23 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+D:/uni/sem3/ca/vivado/final_project/task_2/pipelined_with_hazards/pipelined.sim/sim_1/behav/xsim/glbl.v,1764145850,verilog,,,,glbl,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/simulation/RISC_V_PIPELINED_tb.v,1764695987,verilog,,,,RISC_V_PIPELINED_tb,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/ALU_64_bit.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/ALU_control.v,,ALU_64_bit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/ALU_control.v,1764155063,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/Adder.v,,ALU_control,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/Adder.v,1764230802,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/Branch_unit.v,,Adder,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/Branch_unit.v,1764155035,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/Data_Memory.v,,Branch_unit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/Data_Memory.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/EX_MEM.v,,Data_Memory,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/EX_MEM.v,1764153585,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/ID_EX.v,,EX_MEM,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/ID_EX.v,1764154203,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/IF_ID.v,,ID_EX,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/IF_ID.v,1764154922,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/Instruction_Memory.v,,IF_ID,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/Instruction_Memory.v,1764777192,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/MEM_WB.v,,Instruction_Memory,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/MEM_WB.v,1764156090,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/Program_counter.v,,MEM_WB,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/Program_counter.v,1764226507,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/RISC_V_Processor_Pipelined.v,,Program_Counter,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/RISC_V_Processor_Pipelined.v,1764757165,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/control_unit.v,,RISC_V_Processor_Pipelined,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/control_unit.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/immediate_data_extractor.v,,control_unit,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/immediate_data_extractor.v,1764248479,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/instruction_parser.v,,immediate_data_extractor,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/instruction_parser.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/mux.v,,instruction_parser,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/mux.v,1764145851,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/sources/registerFile.v,,mux,,,,,,,,
+D:/uni/sem3/ca/vivado/final_project/task_2/sources/registerFile.v,1764776324,verilog,,D:/uni/sem3/ca/vivado/final_project/task_2/simulation/RISC_V_PIPELINED_tb.v,,registerFile,,,,,,,,
